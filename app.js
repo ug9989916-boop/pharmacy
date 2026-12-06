@@ -57,4 +57,20 @@ window.adminOrders=async()=>{try{const orders=await request("/admin/orders");sho
 window.updateOrder=async(id,status)=>{try{await request("/admin/orders/"+id,{method:"PATCH",body:JSON.stringify({status})});alert("Order updated")}catch(e){alert(e.message)}};
 $("loginBtn").onclick=accountModal;$("cartBtn").onclick=cartModal;$("searchInput").oninput=renderMedicines;$("searchBtn").onclick=renderMedicines;
 $("categories").onclick=e=>{const b=e.target.closest("button[data-category]");if(!b)return;activeCategory=b.dataset.category;document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("active",x===b));renderMedicines()};
+
+async function restoreSession() {
+  if (!token) return;
+
+  try {
+    user = await request("/me");
+    $("loginBtn").textContent = "My Account";
+  } catch (e) {
+    token = "";
+    user = null;
+    localStorage.removeItem("sp_token");
+    $("loginBtn").textContent = "Login";
+  }
+}
+
+restoreSession();
 loadMedicines();
