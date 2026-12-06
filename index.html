@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Smart Pharmacy | Your Health, Our Priority</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-icon">✚</span><span>SMART <b>PHARMACY</b><small>Your Health, Our Priority</small></span></a>
+  <nav><a href="#home">Home</a><a href="#medicines">Medicines</a><a href="#about">About</a></nav>
+  <div class="header-actions">
+    <button class="btn light" id="loginBtn">Login</button>
+    <button class="btn primary" id="cartBtn">Cart <span id="cartCount">0</span></button>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <span class="eyebrow">CARE THAT COMES TO YOU</span>
+    <h1>Your health,<br><em>our priority.</em></h1>
+    <p>Find everyday healthcare essentials and place your order with ease. Safe, simple and convenient.</p>
+    <a class="btn primary large" href="#medicines">Explore Medicines <span>→</span></a>
+    <div class="trust"><span>✓</span> Easy ordering &nbsp; <span>✓</span> Pharmacy support</div>
+  </div>
+  <div class="hero-art"><div class="art-circle"></div><div class="cross">✚</div><div class="pill pill-one"></div><div class="pill pill-two"></div><div class="art-card"><span>✚</span><b>HEALTH<br>FIRST</b></div></div>
+</section>
+
+<section class="features">
+  <div><span>⌕</span><b>Easy Search</b><small>Find products quickly</small></div>
+  <div><span>♧</span><b>Quality Care</b><small>Clear product information</small></div>
+  <div><span>▣</span><b>Simple Orders</b><small>Order from your device</small></div>
+</section>
+
+<section class="section" id="medicines">
+  <div class="section-heading"><div><span class="eyebrow">OUR PRODUCTS</span><h2>Browse <em>medicines</em></h2></div><div class="search-wrap"><input id="searchInput" placeholder="Search medicines..."><button id="searchBtn">⌕</button></div></div>
+  <div class="category-row" id="categories">
+    <button class="chip active" data-category="All">All</button>
+    <button class="chip" data-category="Pain Relief">Pain Relief</button>
+    <button class="chip" data-category="Vitamins">Vitamins</button>
+    <button class="chip" data-category="First Aid">First Aid</button>
+    <button class="chip" data-category="Personal Care">Personal Care</button>
+  </div>
+  <div class="notice" id="notice">Loading products…</div>
+  <div class="product-grid" id="productGrid"></div>
+</section>
+
+<section class="about section" id="about"><div><span class="eyebrow">ABOUT SMART PHARMACY</span><h2>Better care starts<br>with <em>better access.</em></h2></div><p>Smart Pharmacy brings a simple online shopping experience together with pharmacy stock and order management. For medicine safety, prescription-only products must be reviewed by a qualified pharmacist before they are supplied.</p></section>
+</main>
+
+<footer><a class="brand" href="#"><span class="brand-icon">✚</span><span>SMART <b>PHARMACY</b><small>Your Health, Our Priority</small></span></a><p>© 2026 Smart Pharmacy. Use medicines responsibly.</p></footer>
+
+<div class="modal-backdrop" id="modalBackdrop">
+  <section class="modal" role="dialog" aria-modal="true">
+    <button class="close" id="closeModal">×</button>
+    <div id="modalContent"></div>
+  </section>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
