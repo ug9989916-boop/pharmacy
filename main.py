@@ -6,7 +6,7 @@ from typing import Optional, List
 from pathlib import Path
 import hashlib, secrets, hmac
 
-from .database import get_db, init_db
+from database import get_db, init_db
 
 ROOT = Path(__file__).resolve().parent.parent
 app = FastAPI(title="Smart Pharmacy API", version="1.0.0")
